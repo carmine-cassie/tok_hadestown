@@ -24,12 +24,12 @@ mi toki pona e nimi jan tan toki Greek. (nasin kalama nasa pi toki Inli li weka 
 | `02` | Any Way the Wind Blows | kon li ken e ni taso | 67/67 (100%)|
 | `03` | Come Home With Me | o olin e mi | 45/45 (100%)|
 | `04` | Wedding Song | kalama olin | 57/57 (100%)|
-| `05` | Epic I | open kalama | 14/53 (26%)|
+| `05` | Epic I | open kalama pi jan Opeju | 22/53 (41%)|
 | `06` | Livin' it Up on Top | | 40/117 (34%)|
 | `07` | All I've Ever Known | | 7/55 (12%)|
 | `08` | Way Down Hadestown | | 34/105 (32%)|
 | `09` | A Gathering Storm | |  |
-| `10` | Epic II | pali kalama |  |
+| `10` | Epic II | pali kalama pi jan Opeju |  |
 | `11` | Chant | |  |
 | `12` | Hey, Little Songbird | |  |
 | `13` | When the Chips are Down | |  |
@@ -45,7 +45,7 @@ mi toki pona e nimi jan tan toki Greek. (nasin kalama nasa pi toki Inli li weka 
 | `23` | If it's True | |  |
 | `24` | How Long? | |  |
 | `25` | Chant II | |  |
-| `26` | Epic III | pini kalama |  |
+| `26` | Epic III | pini kalama pi jan Opeju |  |
 | `27` | Promises | |  |
 | `28` | Word to the Wise | |  |
 | `29` | His Kiss, the Riot | |  |
