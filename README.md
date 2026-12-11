@@ -24,8 +24,8 @@ mi toki pona e nimi jan tan toki Greek. (nasin kalama nasa pi toki Inli li weka 
 | `02` | Any Way the Wind Blows | kon li ken e ni taso | 67/67 (100%)|
 | `03` | Come Home With Me | o olin e mi | 45/45 (100%)|
 | `04` | Wedding Song | kalama olin | 57/57 (100%)|
-| `05` | Epic I | open kalama pi jan Opeju | 22/53 (41%)|
-| `06` | Livin' it Up on Top | | 40/117 (34%)|
+| `05` | Epic I | open kalama pi jan Opeju | 53/53 (100%)|
+| `06` | Livin' it Up on Top | musi lon sewi ma | 61/117 (52%)|
 | `07` | All I've Ever Known | | 7/55 (12%)|
 | `08` | Way Down Hadestown | | 34/105 (32%)|
 | `09` | A Gathering Storm | |  |
